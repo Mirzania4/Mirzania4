@@ -1,6 +1,6 @@
 <!-- Banner Header (Animasi Teks Mengetik) -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=F48FB1&center=true&vCenter=true&width=500&lines=Hi+there,+Welcome+to+my+GitHub!+🎀;Informatics+Engineering+Student+✨;Building+Web,+Mobile" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=F48FB1&center=true&vCenter=true&width=500&lines=Hi+there,+Welcome+to+my+GitHub!+🎀;Informatics+Engineering+Student+✨" alt="Typing SVG" />
 </div>
 
 <p align="center">
